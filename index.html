@@ -1,182 +1,476 @@
-const articles = [
-  {
-    id: "space-mystery-1",
-    title: "মহাকাশের অজানা রহস্য",
-    category: "Space Mystery",
-    icon: "🌌",
-    date: "2026-12-20",
-    description: "মহাবিশ্বের এমন কিছু রহস্য, যেগুলোর উত্তর এখনো বিজ্ঞানীরা খুঁজছেন।",
-    content: `
-      <p>মহাবিশ্ব বিশাল এবং রহস্যে ভরা। আমরা এখনো এর সামান্য অংশ সম্পর্কে জানতে পেরেছি।</p>
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RONE FOOTBALL | Live Scores & News</title>
 
-      <h2>মহাবিশ্ব কত বড়?</h2>
-      <p>বিজ্ঞানীদের মতে, পর্যবেক্ষণযোগ্য মহাবিশ্বের ব্যাস প্রায় ৯৩ বিলিয়ন আলোকবর্ষ। এর বাইরে কী আছে, তা এখনো নিশ্চিতভাবে জানা যায়নি।</p>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background:#080d18;color:#fff;
+  font-family:Arial,sans-serif;line-height:1.6
+}
+a{text-decoration:none;color:inherit}
+header{
+  background:#101a2b;padding:18px 6%;
+  display:flex;justify-content:space-between;
+  align-items:center;flex-wrap:wrap;gap:15px;
+  border-bottom:1px solid #29364b
+}
+.logo{font-size:24px;font-weight:900}
+.logo span{color:#22d3ee}
+nav{display:flex;gap:17px;flex-wrap:wrap}
+nav a{color:#cbd5e1;font-size:14px}
+.hero{
+  padding:65px 7%;
+  background:linear-gradient(120deg,#102d43,#11172c,#25154b)
+}
+.hero h1{font-size:clamp(32px,6vw,55px)}
+.hero h1 span{color:#22d3ee}
+.hero p{color:#cbd5e1;margin:10px 0 20px}
+.container{padding:35px 6%;max-width:1250px;margin:auto}
+.section-title{font-size:25px;margin-bottom:18px}
+.panel{
+  background:#111c2e;border:1px solid #26364d;
+  border-radius:12px;padding:20px;margin-bottom:25px
+}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:17px}
+select,button{
+  background:#1b2b43;color:white;
+  border:1px solid #40516d;border-radius:7px;
+  padding:11px 14px;cursor:pointer
+}
+button.primary{background:#087e9a;border:0}
+.match{
+  display:grid;grid-template-columns:1fr auto 1fr;
+  align-items:center;gap:12px;padding:16px 5px;
+  border-bottom:1px solid #2a374b;text-align:center
+}
+.team{font-weight:bold}
+.score{font-size:22px;font-weight:bold;color:#22d3ee}
+.status{font-size:12px;color:#a5b4fc}
+.live{color:#fb7185;font-weight:bold}
+.match small{display:block;color:#9caec5}
+.news-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:15px
+}
+.news-card{
+  background:#16243a;border:1px solid #30405a;
+  border-radius:10px;padding:17px
+}
+.news-card h3{font-size:16px;margin-bottom:10px}
+.news-card p{font-size:12px;color:#aebbd0}
+.news-card a{color:#22d3ee;display:inline-block;margin-top:12px}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:400px}
+th,td{padding:11px;text-align:center;border-bottom:1px solid #30405a}
+th{color:#22d3ee}
+.message{color:#aebbd0;padding:15px;text-align:center}
+.error{color:#fca5a5}
+footer{
+  background:#101a2b;text-align:center;
+  padding:30px;color:#aebbd0;margin-top:30px
+}
+footer strong{color:#22d3ee}
+@media(max-width:650px){
+  header{justify-content:center}
+  nav{justify-content:center}
+  .news-grid{grid-template-columns:1fr}
+  .container{padding:25px 4%}
+}
+</style>
+</head>
 
-      <h2>ব্ল্যাক হোলের রহস্য</h2>
-      <p>ব্ল্যাক হোল এমন একটি মহাকাশীয় বস্তু, যার মহাকর্ষ এত শক্তিশালী যে আলোও এর ভেতর থেকে বের হতে পারে না।</p>
+<body>
 
-      <h2>এখনো অজানা অনেক কিছু</h2>
-      <p>ডার্ক ম্যাটার ও ডার্ক এনার্জি সম্পর্কে বিজ্ঞানীরা গবেষণা করছেন। এগুলো মহাবিশ্বের বড় কিছু রহস্যের সঙ্গে জড়িত।</p>
+<header>
+  <a class="logo" href="#">RONE <span>FOOTBALL</span></a>
+  <nav>
+    <a href="#matches">Matches</a>
+    <a href="#news">Football News</a>
+    <a href="#table">Standings</a>
+  </nav>
+</header>
 
-      <h2>শেষ কথা</h2>
-      <p>মহাকাশ নিয়ে মানুষের অনুসন্ধান এখনো চলছে। ভবিষ্যতে হয়তো আমরা আরও অনেক রহস্যের উত্তর জানতে পারব।</p>
+<section class="hero">
+  <h1>YOUR WORLD OF <span>FOOTBALL</span></h1>
+  <p>Live scores, match schedules, football news and league tables.</p>
+  <a href="#matches"><button class="primary">Explore Matches ⚽</button></a>
+</section>
 
-      <p><strong>তথ্যসূত্র:</strong>
-      <a href="https://science.nasa.gov/" target="_blank" rel="noopener">NASA Science</a></p>
-    `
-  },
-  {
-    id: "ocean-mystery-1",
-    title: "সমুদ্রের গভীরে কী লুকিয়ে আছে?",
-    category: "Ocean Mystery",
-    icon: "🌊",
-    date: "2026-12-20",
-    description: "পৃথিবীর সমুদ্রের গভীর অঞ্চল এখনো অনেকটাই অজানা।",
-    content: `
-      <p>পৃথিবীর বিশাল অংশ সমুদ্র দিয়ে ঢাকা। সমুদ্রের গভীর অঞ্চলে এমন অনেক প্রাণী ও পরিবেশ রয়েছে, যেগুলো সম্পর্কে আমরা খুব কম জানি।</p>
+<main class="container">
 
-      <h2>গভীর সমুদ্রের অন্ধকার</h2>
-      <p>সমুদ্রের অনেক গভীরে সূর্যের আলো পৌঁছায় না। সেখানে বসবাসকারী প্রাণীরা অন্ধকার পরিবেশের সঙ্গে মানিয়ে নিয়েছে।</p>
+<section class="panel" id="matches">
+  <h2 class="section-title">⚽ Match Centre</h2>
+  <p class="message" id="apiStatus">Connect your football API to load match data.</p>
 
-      <h2>অদ্ভুত সামুদ্রিক প্রাণী</h2>
-      <p>গভীর সমুদ্রে এমন কিছু প্রাণী রয়েছে যারা নিজেরাই আলো তৈরি করতে পারে। এই বৈশিষ্ট্যকে বায়োলুমিনেসেন্স বলা হয়।</p>
+  <div class="controls">
+    <select id="league">
+      <option value="PL">Premier League</option>
+      <option value="PD">La Liga</option>
+      <option value="BL1">Bundesliga</option>
+      <option value="SA">Serie A</option>
+      <option value="FL1">Ligue 1</option>
+      <option value="CL">Champions League</option>
+    </select>
 
-      <h2>শেষ কথা</h2>
-      <p>সমুদ্রের গভীরতা নিয়ে গবেষণা এখনো চলছে। প্রতিটি নতুন অভিযান আমাদের নতুন তথ্য জানায়।</p>
+    <button class="primary" id="loadMatches">Load Matches</button>
+  </div>
 
-      <p><strong>তথ্যসূত্র:</strong>
-      <a href="https://oceanexplorer.noaa.gov/" target="_blank" rel="noopener">NOAA Ocean Exploration</a></p>
-    `
-  },
-  {
-    id: "history-mystery-1",
-    title: "প্রাচীন ইতিহাসের বিস্ময়",
-    category: "History Mystery",
-    icon: "🏛️",
-    date: "2026-12-20",
-    description: "প্রাচীন সভ্যতার কিছু অসাধারণ নির্মাণ ও তাদের ইতিহাস।",
-    content: `
-      <p>প্রাচীন সভ্যতাগুলো আমাদের জন্য রেখে গেছে অসংখ্য স্থাপনা, নিদর্শন ও গল্প।</p>
+  <div id="matchesList" class="message">
+    Select a league and load matches.
+  </div>
+  <p class="message">Scores and match status depend on your API plan and data availability.</p>
+</section>
 
-      <h2>প্রাচীন স্থাপত্য</h2>
-      <p>মিশরের পিরামিড প্রাচীন বিশ্বের অন্যতম পরিচিত স্থাপত্য। এগুলো কীভাবে তৈরি হয়েছিল, তা নিয়ে দীর্ঘদিন ধরে গবেষণা চলছে।</p>
+<section class="panel" id="table">
+  <h2 class="section-title">🏆 League Standings</h2>
+  <div class="controls">
+    <button class="primary" id="loadTable">Load League Table</button>
+  </div>
+  <div id="tableArea" class="message">Select a league to see its standings.</div>
+</section>
 
-      <h2>ইতিহাস জানার গুরুত্ব</h2>
-      <p>প্রত্নতত্ত্ববিদরা প্রাচীন বস্তু, স্থাপনা ও লিখিত দলিল পরীক্ষা করে অতীত সম্পর্কে ধারণা তৈরি করেন।</p>
+<section class="panel" id="news">
+  <h2 class="section-title">📰 Latest Football News</h2>
+  <div class="controls">
+    <button class="primary" id="loadNews">Refresh News</button>
+  </div>
+  <div id="newsArea" class="news-grid">
+    <p class="message">Loading football news...</p>
+  </div>
+  <p class="message">
+    News headlines from BBC Sport. Full stories open on the original website.
+  </p>
+</section>
 
-      <h2>শেষ কথা</h2>
-      <p>ইতিহাসের প্রতিটি আবিষ্কার আমাদের অতীতকে আরও ভালোভাবে বুঝতে সাহায্য করে।</p>
+<section class="panel">
+  <h2 class="section-title">📺 Match Highlights</h2>
+  <p class="message">
+    Watch available official highlights on football broadcasters.
+  </p>
+  <div class="news-grid">
+    <div class="news-card">
+      <h3>Premier League</h3>
+      <a href="https://www.premierleague.com/" target="_blank" rel="noopener">Visit Official Website →</a>
+    </div>
+    <div class="news-card">
+      <h3>UEFA Champions League</h3>
+      <a href="https://www.uefa.com/uefachampionsleague/" target="_blank" rel="noopener">Visit UEFA →</a>
+    </div>
+    <div class="news-card">
+      <h3>La Liga</h3>
+      <a href="https://www.laliga.com/" target="_blank" rel="noopener">Visit Official Website →</a>
+    </div>
+  </div>
+</section>
 
-      <p><strong>তথ্যসূত্র:</strong>
-      <a href="https://www.britannica.com/" target="_blank" rel="noopener">Encyclopaedia Britannica</a></p>
-    `
-  },
-  {
-    id: "amazing-facts-1",
-    title: "পৃথিবী সম্পর্কে ৫টি বিস্ময়কর তথ্য",
-    category: "Amazing Facts",
-    icon: "✨",
-    date: "2026-12-20",
-    description: "আমাদের পৃথিবী সম্পর্কে কয়েকটি মজার বৈজ্ঞানিক তথ্য।",
-    content: `
-      <p>আমরা যে পৃথিবীতে বাস করি, সেটি সম্পর্কে এখনো অনেক মজার বিষয় জানার আছে।</p>
+</main>
 
-      <h2>১. পৃথিবী পুরোপুরি গোল নয়</h2>
-      <p>পৃথিবী মেরু অঞ্চলে সামান্য চাপা এবং বিষুবরেখার কাছে কিছুটা স্ফীত।</p>
+<footer>
+  <strong>RONE FOOTBALL</strong>
+  <p>All About Football in One Place.</p>
+  <p>© 2026 RONE FOOTBALL</p>
+</footer>
 
-      <h2>২. পৃথিবীর পৃষ্ঠের বেশিরভাগই জল</h2>
-      <p>পৃথিবীর পৃষ্ঠের প্রায় ৭১ শতাংশ জল দিয়ে ঢাকা।</p>
+<script>
 
-      <h2>৩. পৃথিবীর বায়ুমণ্ডল আমাদের রক্ষা করে</h2>
-      <p>বায়ুমণ্ডল সূর্যের ক্ষতিকর বিকিরণের একটি অংশ আটকে দেয় এবং তাপমাত্রা নিয়ন্ত্রণে সাহায্য করে।</p>
+// =====================================
+// 1. API CONFIGURATION
+// =====================================
 
-      <h2>শেষ কথা</h2>
-      <p>বিজ্ঞান আমাদের চারপাশের পৃথিবীকে নতুনভাবে চিনতে সাহায্য করে।</p>
+// Get your API token from football-data.org
+// Paste it between the quotation marks.
 
-      <p><strong>তথ্যসূত্র:</strong>
-      <a href="https://science.nasa.gov/earth/" target="_blank" rel="noopener">NASA Earth</a></p>
-    `
-  }
-];
+const API_TOKEN = "PASTE_YOUR_API_TOKEN_HERE";
 
-let selectedCategory = "All";
+const API_URL = "https://api.football-data.org/v4";
 
-function escapeHTML(value) {
-  return String(value).replace(/[&<>"']/g, char => ({
-    "&": "&amp;",
-    "<": "&lt;",
-    ">": "&gt;",
-    '"': "&quot;",
-    "'": "&#39;"
-  })[char]);
+const headers = {
+  "X-Auth-Token": API_TOKEN
+};
+
+const league = document.getElementById("league");
+const matchesList = document.getElementById("matchesList");
+const tableArea = document.getElementById("tableArea");
+const apiStatus = document.getElementById("apiStatus");
+
+function escapeHTML(value){
+  return String(value ?? "").replace(/[&<>"']/g, c => ({
+    "&":"&amp;",
+    "<":"&lt;",
+    ">":"&gt;",
+    '"':"&quot;",
+    "'":"&#39;"
+  })[c]);
 }
 
-function renderArticles() {
-  const grid = document.getElementById("articleGrid");
-  if (!grid) return;
-
-  const search = document.getElementById("searchInput").value.toLowerCase();
-
-  const filtered = articles.filter(article => {
-    const matchesCategory =
-      selectedCategory === "All" ||
-      article.category === selectedCategory;
-
-    const matchesSearch =
-      (article.title + " " + article.description + " " + article.category)
-      .toLowerCase().includes(search);
-
-    return matchesCategory && matchesSearch;
+function formatDate(value){
+  return new Date(value).toLocaleString("en-GB",{
+    day:"numeric",
+    month:"short",
+    hour:"2-digit",
+    minute:"2-digit"
   });
-
-  grid.innerHTML = filtered.map(article => `
-    <a class="article-card" href="article.html?id=${encodeURIComponent(article.id)}">
-      <div class="article-image">${escapeHTML(article.icon)}</div>
-      <div class="article-info">
-        <span class="article-category">${escapeHTML(article.category)}</span>
-        <h3>${escapeHTML(article.title)}</h3>
-        <p>${escapeHTML(article.description)}</p>
-        <span class="read-more">Read More →</span>
-      </div>
-    </a>
-  `).join("");
-
-  document.getElementById("noResults").hidden = filtered.length > 0;
 }
 
-document.addEventListener("DOMContentLoaded", () => {
-  if (document.getElementById("articleGrid")) {
-    renderArticles();
+async function apiRequest(url){
+  const response = await fetch(url,{headers});
 
-    document.getElementById("searchInput")
-      .addEventListener("input", renderArticles);
-
-    document.querySelectorAll(".filter").forEach(button => {
-      button.addEventListener("click", () => {
-        selectedCategory = button.dataset.filter;
-
-        document.querySelectorAll(".filter").forEach(item =>
-          item.classList.remove("active")
-        );
-
-        button.classList.add("active");
-        renderArticles();
-      });
-    });
-
-    document.querySelectorAll(".category-card").forEach(card => {
-      card.addEventListener("click", () => {
-        selectedCategory = card.dataset.category;
-
-        document.querySelectorAll(".filter").forEach(item => {
-          item.classList.toggle(
-            "active",
-            item.dataset.filter === selectedCategory
-          );
-        });
-
-        renderArticles();
-      });
-    });
+  if(!response.ok){
+    throw new Error(
+      response.status === 403
+      ? "এই লিগ তোমার API প্ল্যানে নেই।"
+      : response.status === 429
+      ? "API request limit শেষ হয়েছে। পরে চেষ্টা করো।"
+      : "API error: " + response.status
+    );
   }
-});
+
+  return response.json();
+}
+
+// =====================================
+// 2. MATCHES
+// =====================================
+
+async function loadMatches(){
+  if(!API_TOKEN || API_TOKEN.includes("PASTE_")){
+    matchesList.innerHTML =
+      '<p class="error">প্রথমে API Token বসাতে হবে।</p>';
+    apiStatus.textContent = "API token not connected.";
+    return;
+  }
+
+  matchesList.innerHTML = "Loading matches...";
+  apiStatus.textContent = "Connecting to football data...";
+
+  try{
+    const code = league.value;
+
+    const today = new Date();
+    const from = new Date(today);
+    from.setDate(today.getDate()-2);
+
+    const to = new Date(today);
+    to.setDate(today.getDate()+5);
+
+    const dateFrom = from.toISOString().slice(0,10);
+    const dateTo = to.toISOString().slice(0,10);
+
+    const url = `${API_URL}/competitions/${code}/matches?dateFrom=${dateFrom}&dateTo=${dateTo}`;
+
+    const data = await apiRequest(url);
+
+    if(!data.matches || !data.matches.length){
+      matchesList.innerHTML = "এই সময়ের কোনো ম্যাচ পাওয়া যায়নি।";
+      apiStatus.textContent = "Data loaded.";
+      return;
+    }
+
+    const sorted = data.matches.sort(
+      (a,b)=>new Date(a.utcDate)-new Date(b.utcDate)
+    );
+
+    matchesList.innerHTML = sorted.map(match=>{
+      const home = escapeHTML(match.homeTeam.name);
+      const away = escapeHTML(match.awayTeam.name);
+
+      const status = match.status;
+      const running = status==="IN_PLAY" || status==="PAUSED";
+
+      let score = "- : -";
+
+      if(match.score && match.score.fullTime &&
+         match.score.fullTime.home !== null){
+        score =
+          match.score.fullTime.home+" : "+
+          match.score.fullTime.away;
+      }
+
+      if(running && match.score && match.score.regularTime &&
+         match.score.regularTime.home !== null){
+        score =
+          match.score.regularTime.home+" : "+
+          match.score.regularTime.away;
+      }
+
+      let label = status==="FINISHED"
+        ? "Full Time"
+        : status==="IN_PLAY"
+        ? "In Progress"
+        : status==="PAUSED"
+        ? "Half Time"
+        : status==="SCHEDULED" || status==="TIMED"
+        ? "Upcoming"
+        : status;
+
+      return `
+        <div class="match">
+          <div class="team">
+            ${home}
+            <small>${escapeHTML(match.homeTeam.shortName || "")}</small>
+          </div>
+
+          <div>
+            <div class="score">${score}</div>
+            <div class="status ${running?"live":""}">
+              ${running?"● LIVE":escapeHTML(label)}
+            </div>
+            <small>${formatDate(match.utcDate)} UTC</small>
+          </div>
+
+          <div class="team">
+            ${away}
+            <small>${escapeHTML(match.awayTeam.shortName || "")}</small>
+          </div>
+        </div>
+      `;
+    }).join("");
+
+    apiStatus.textContent = "Match data loaded successfully.";
+
+  }catch(error){
+    matchesList.innerHTML =
+      '<p class="error">'+escapeHTML(error.message)+'</p>';
+    apiStatus.textContent = "Could not load match data.";
+  }
+}
+
+// =====================================
+// 3. LEAGUE TABLE
+// =====================================
+
+async function loadTable(){
+  if(!API_TOKEN || API_TOKEN.includes("PASTE_")){
+    tableArea.innerHTML =
+      '<p class="error">আগে API Token বসাও।</p>';
+    return;
+  }
+
+  tableArea.innerHTML = "Loading league table...";
+
+  try{
+    const code = league.value;
+    const data = await apiRequest(
+      `${API_URL}/competitions/${code}/standings`
+    );
+
+    const standings = data.standings.find(
+      s=>s.type==="TOTAL"
+    ) || data.standings[0];
+
+    if(!standings || !standings.table.length){
+      tableArea.innerHTML = "League table পাওয়া যায়নি।";
+      return;
+    }
+
+    tableArea.innerHTML = `
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Team</th>
+              <th>MP</th>
+              <th>W</th>
+              <th>D</th>
+              <th>L</th>
+              <th>Pts</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${standings.table.map(team=>`
+              <tr>
+                <td>${team.position}</td>
+                <td style="text-align:left">
+                  ${escapeHTML(team.team.name)}
+                </td>
+                <td>${team.playedGames}</td>
+                <td>${team.won}</td>
+                <td>${team.draw}</td>
+                <td>${team.lost}</td>
+                <td><strong>${team.points}</strong></td>
+              </tr>
+            `).join("")}
+          </tbody>
+        </table>
+      </div>
+    `;
+
+  }catch(error){
+    tableArea.innerHTML =
+      '<p class="error">'+escapeHTML(error.message)+'</p>';
+  }
+}
+
+// =====================================
+// 4. FOOTBALL NEWS
+// =====================================
+
+async function loadNews(){
+  const area = document.getElementById("newsArea");
+  area.innerHTML = '<p class="message">Loading news...</p>';
+
+  const feed =
+    "https://feeds.bbci.co.uk/sport/football/rss.xml";
+
+  const url =
+    "https://api.rss2json.com/v1/api.json?rss_url="+
+    encodeURIComponent(feed);
+
+  try{
+    const response = await fetch(url);
+    if(!response.ok) throw new Error("News service unavailable");
+
+    const data = await response.json();
+
+    if(data.status!=="ok" || !data.items.length){
+      throw new Error("No news available");
+    }
+
+    area.innerHTML = data.items.slice(0,12).map(item=>`
+      <article class="news-card">
+        <h3>${escapeHTML(item.title)}</h3>
+        <p>${escapeHTML(item.pubDate || "")}</p>
+        <a href="${escapeHTML(item.link)}"
+           target="_blank" rel="noopener">
+           Read Full Story →
+        </a>
+      </article>
+    `).join("");
+
+  }catch(error){
+    area.innerHTML = `
+      <div class="news-card">
+        <h3>Football News</h3>
+        <p>News feed could not load right now.</p>
+        <a href="https://www.bbc.com/sport/football"
+           target="_blank" rel="noopener">
+           Read BBC Football News →
+        </a>
+      </div>
+    `;
+  }
+}
+
+// =====================================
+// 5. BUTTONS
+// =====================================
+
+document.getElementById("loadMatches")
+  .addEventListener("click",loadMatches);
+
+document.getElementById("loadTable")
+  .addEventListener("click",loadTable);
+
+document.getElementById("loadNews")
+  .addEventListener("click",loadNews);
+
+// Load news automatically
+loadNews();
+
+</script>
+</body>
+</html>
