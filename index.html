@@ -1,129 +1,49 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<title>Rone – Football & Gaming</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<style>
-:root{--bg:#0b0f1a;--card:#141b2e;--line:#243049;--ink:#eaf0ff;--muted:#98a3bd;--green:#22e07a;--purple:#8b5cf6;--orange:#ff7a1a;color-scheme:dark}
-*{box-sizing:border-box}
+/articles/:slug.html /articles/template.html 200
+/categories/:slug.html /categories/template.html 200<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a855f7"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs><circle cx="24" cy="24" r="20" fill="#0a0b24" stroke="url(#g)" stroke-width="2.5"/><ellipse cx="24" cy="24" rx="22" ry="7" fill="none" stroke="url(#g)" stroke-width="1.5" transform="rotate(-25 24 24)"/><text x="24" y="31" text-anchor="middle" font-size="22" font-weight="800" fill="url(#g)" font-family="Georgia,serif">R</text><circle cx="40" cy="14" r="2" fill="#fff"/></svg><!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RONE MYSTERY</title><meta name="description" content="RONE MYSTERY: Discover What You Never Knew."><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css"></head><body data-page="home"><header id="hd"></header><main id="app" class="w"></main><footer id="ft"></footer><script src="js/articles.js"></script><script src="js/site.js"></script></body></html><!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Article | RONE MYSTERY</title><meta name="description" content="RONE MYSTERY: Discover What You Never Knew."><link rel="icon" href="../favicon.svg"><link rel="stylesheet" href="../style.css"></head><body data-page="article"><header id="hd"></header><main id="app" class="w"></main><footer id="ft"></footer><script src="../js/articles.js"></script><script src="../js/site.js"></script></body></html><!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Category | RONE MYSTERY</title><meta name="description" content="RONE MYSTERY: Discover What You Never Knew."><link rel="icon" href="../favicon.svg"><link rel="stylesheet" href="../style.css"></head><body data-page="category"><header id="hd"></header><main id="app" class="w"></main><footer id="ft"></footer><script src="../js/articles.js"></script><script src="../js/site.js"></script></body></html><!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>About Us | RONE MYSTERY</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css"></head><body data-page="text"><header id="hd"></header><main id="app" class="w"><div class="txt"><h1>About Us</h1><p>RONE MYSTERY is a place for curious minds. We explore the mysteries of space, the oceans and history, along with amazing facts, and we link to reliable sources so you can read more.</p><p><b>Discover What You Never Knew.</b></p></div></main><footer id="ft"></footer><script src="js/articles.js"></script><script src="js/site.js"></script></body></html><!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Contact Us | RONE MYSTERY</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css"></head><body data-page="text"><header id="hd"></header><main id="app" class="w"><div class="txt"><h1>Contact Us</h1><p>Have a question or a mystery suggestion? Send us a message.</p><form name="contact" method="POST" data-netlify="true"><input type="hidden" name="form-name" value="contact"><label>Name<input name="name" required></label><label>Email<input type="email" name="email" required></label><label>Message<textarea name="message" rows="5" required></textarea></label><button class="btn" type="submit">Send Message</button></form></div></main><footer id="ft"></footer><script src="js/articles.js"></script><script src="js/site.js"></script></body></html><!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacy Policy | RONE MYSTERY</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css"></head><body data-page="text"><header id="hd"></header><main id="app" class="w"><div class="txt"><h1>Privacy Policy</h1><p>RONE MYSTERY does not require an account and does not sell personal data. If you use the contact form, we receive the name, email and message you send, and we use them only to reply. This site is hosted on Netlify, which may keep standard server logs. If we add analytics or advertising in the future, this policy will be updated.</p></div></main><footer id="ft"></footer><script src="js/articles.js"></script><script src="js/site.js"></script></body></html><!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Disclaimer | RONE MYSTERY</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css"></head><body data-page="text"><header id="hd"></header><main id="app" class="w"><div class="txt"><h1>Disclaimer</h1><p>RONE MYSTERY is for information and entertainment. We try to keep articles accurate and link to sources, but science and history change as new evidence appears. Please check the sources listed in each article. Unsolved mysteries are described as unsolved, and theories are not facts.</p></div></main><footer id="ft"></footer><script src="js/articles.js"></script><script src="js/site.js"></script></body></html>:root{--p:#7c3aed;--b:#3b82f6;--t:#e8eaff;--m:#9aa3c7;--card:#0d1030cc;--ln:#ffffff18}
+*{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-a{color:inherit}
-.wrap{max-width:64rem;margin:0 auto;padding:0 1.1rem}
-header{position:sticky;top:0;z-index:5;background:rgba(11,15,26,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.7rem;padding-bottom:.7rem}
-.logo{font-weight:800;font-size:1.25rem;text-decoration:none}
-.logo span{color:var(--green)}
-nav{display:flex;gap:1rem;font-size:.92rem;overflow-x:auto}
-nav a{text-decoration:none;color:var(--muted);white-space:nowrap}
-nav a:hover{color:var(--ink)}
-.hero{padding:3.5rem 0 3rem;background:radial-gradient(60rem 22rem at 80% -10%,rgba(139,92,246,.35),transparent),radial-gradient(50rem 20rem at 0% 0%,rgba(34,224,122,.25),transparent)}
-h1{font-size:clamp(2.2rem,9vw,4rem);line-height:1.1;margin:0 0 1rem;font-weight:800}
-h1 em{font-style:normal;color:var(--green)}
-h1 b{color:var(--orange)}
-.hero p{color:var(--muted);max-width:32rem;margin:0 0 1.5rem;font-size:1.1rem}
-.btn{display:inline-block;padding:.75rem 1.3rem;border-radius:.6rem;font-weight:700;text-decoration:none;margin:0 .5rem .5rem 0}
-.btn.g{background:var(--green);color:#04210f}
-.btn.o{background:var(--orange);color:#2a1000}
-section{padding:2.5rem 0}
-h2{font-size:1.6rem;margin:0 0 1.2rem}
-h2::before{content:"";display:inline-block;width:.5rem;height:1.4rem;border-radius:.2rem;background:var(--c,var(--green));margin-right:.6rem;vertical-align:-.2rem}
-.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:.9rem;padding:1.1rem}
-.card h3{margin:0 0 .3rem;font-size:1.05rem;line-height:1.4}
-.card h3 a{text-decoration:none}
-.card p{margin:0 0 .8rem;color:var(--muted);font-size:.9rem}
-.more{color:var(--green);font-weight:700;text-decoration:none}
-.scores{background:var(--card);border:1px solid var(--line);border-radius:.9rem;padding:.6rem;max-width:26rem}
-.scores iframe{width:100%;height:440px;border:0;border-radius:.6rem;background:#fff}
-.video{aspect-ratio:16/9;max-width:42rem;border-radius:.9rem;overflow:hidden;border:1px solid var(--line);background:#000;margin-bottom:.8rem}
-.video iframe{width:100%;height:100%;border:0}
-.tag{color:var(--muted);font-size:.85rem;margin:-.6rem 0 1rem}
-footer{border-top:1px solid var(--line);padding:1.5rem 0 2.5rem;color:var(--muted);text-align:center}
-</style>
-</head>
-<body>
-<header>
-<div class="wrap">
-<a class="logo" href="#top">RONE<span>.</span>GG</a>
-<nav><a href="#scores">Scores</a><a href="#news">News</a><a href="#freefire">Free Fire</a><a href="#highlights">Highlights</a></nav>
-</div>
-</header>
-
-<div class="hero" id="top">
-<div class="wrap">
-<h1><em>Football</em> &amp; <b>Gaming</b> hub</h1>
-<p>Live scores, latest football news, Free Fire videos and match highlights. Updated automatically.</p>
-<a class="btn g" href="#scores">Live scores</a><a class="btn o" href="#freefire">Free Fire</a>
-</div>
-</div>
-
-<main class="wrap">
-<section id="scores">
-<h2>Live Scores</h2>
-<div class="scores">
-<iframe src="https://sportscore.com/embed/fixtures/football/team/real-madrid/" title="Football fixtures and live scores" loading="lazy"></iframe>
-</div>
-</section>
-
-<section id="news" style="--c:var(--purple)">
-<h2>Football News</h2>
-<p class="tag">Latest headlines from BBC Sport</p>
-<div class="grid" id="newsBox">
-<article class="card"><h3>BBC Sport Football</h3><p>Latest news, results and transfer stories.</p><a class="more" href="https://www.bbc.com/sport/football" target="_blank" rel="noopener">Read news →</a></article>
-<article class="card"><h3>ESPN Soccer</h3><p>Match reports, tables and big stories.</p><a class="more" href="https://www.espn.com/soccer/" target="_blank" rel="noopener">Read news →</a></article>
-<article class="card"><h3>Goal</h3><p>Transfers, rumours and match analysis.</p><a class="more" href="https://www.goal.com" target="_blank" rel="noopener">Read news →</a></article>
-</div>
-</section>
-
-<section id="freefire" style="--c:var(--orange)">
-<h2>Free Fire Videos</h2>
-<p class="tag">Latest uploads from the official Garena Free Fire channel</p>
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UU7qTEluetD2pDB7lUBBlKuw" title="Free Fire latest videos" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
-<a class="more" href="https://www.youtube.com/channel/UC7qTEluetD2pDB7lUBBlKuw" target="_blank" rel="noopener">Open channel on YouTube →</a>
-</section>
-
-<section id="highlights" style="--c:var(--green)">
-<h2>YouTube Highlights</h2>
-<p class="tag">Latest uploads from the official Premier League channel</p>
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UUG5qGWdu8nIRZqJ_GgDwQ-w" title="Premier League latest videos" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
-<a class="more" href="https://www.youtube.com/channel/UCG5qGWdu8nIRZqJ_GgDwQ-w" target="_blank" rel="noopener">Open channel on YouTube →</a>
-</section>
-</main>
-
-<footer>© 2026 Rone</footer>
-
-<script>
-(function(){
-  var box = document.getElementById("newsBox");
-  var feed = "https://feeds.bbci.co.uk/sport/football/rss.xml";
-  fetch("https://api.rss2json.com/v1/api.json?rss_url=" + encodeURIComponent(feed))
-    .then(function(r){ return r.json(); })
-    .then(function(d){
-      if(d.status !== "ok" || !d.items || !d.items.length){ return; }
-      box.innerHTML = "";
-      d.items.slice(0, 6).forEach(function(item){
-        if(item.link.indexOf("https://") !== 0){ return; }
-        var card = document.createElement("article");
-        card.className = "card";
-        var h = document.createElement("h3");
-        var a = document.createElement("a");
-        a.href = item.link; a.target = "_blank"; a.rel = "noopener";
-        a.textContent = item.title;
-        h.appendChild(a);
-        var p = document.createElement("p");
-        var dt = new Date(String(item.pubDate).replace(" ", "T") + "Z");
-        p.textContent = isNaN(dt) ? "BBC Sport" : "BBC Sport · " + dt.toLocaleDateString();
-        var more = document.createElement("a");
-        more.className = "more"; more.href = item.link; more.target = "_blank"; more.rel = "noopener";
-        more.textContent = "Read story →";
-        card.appendChild(h); card.appendChild(p); card.appendChild(more);
-        box.appendChild(card);
-      });
-    })
-    .catch(function(){});
-})();
-</script>
-</body>
-</html>
+body{background:radial-gradient(ellipse at top,#1a1250 0,#0a0b24 45%,#05060f 100%) fixed;color:var(--t);font:17px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:radial-gradient(1px 1px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 90px 120px,#bcd,transparent),radial-gradient(2px 2px at 160px 70px,#fff8,transparent),radial-gradient(1px 1px at 50px 160px,#fff,transparent);background-size:200px 200px;opacity:.5;animation:tw 6s ease-in-out infinite alternate}
+@keyframes tw{to{opacity:.2}}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+a{color:#a5b4fc;text-decoration:none}
+img{max-width:100%;display:block}
+main{flex:1;padding-bottom:40px;animation:up .5s ease}
+.w{max-width:1100px;margin:auto;padding:0 18px;width:100%}
+header{position:sticky;top:0;z-index:9;background:#070820ee;backdrop-filter:blur(8px);border-bottom:1px solid var(--ln)}
+.hb{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:10px 18px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;letter-spacing:.2em;line-height:1;filter:drop-shadow(0 0 8px #7c3aed88)}
+.logo em{display:block;font-style:normal;font-size:.62rem;letter-spacing:.5em;color:#93a4ff;margin-top:4px}
+nav{display:flex;gap:18px;margin-left:auto;font-size:.95rem}
+nav a{color:var(--t)}nav a:hover,nav a.on{color:#c4b5fd}
+#mb{display:none;margin-left:auto;background:none;border:1px solid var(--ln);color:#fff;font-size:1.3rem;border-radius:8px;padding:2px 10px}
+#sf{display:flex;gap:6px}
+#sf input{background:#0c0e2b;border:1px solid var(--ln);color:#fff;border-radius:20px;padding:7px 14px;width:190px;font-size:.9rem}
+#sf button,.btn,.chip{background:linear-gradient(135deg,var(--p),var(--b));border:0;color:#fff;border-radius:20px;padding:8px 18px;font-size:.95rem;cursor:pointer;display:inline-block}
+#sf button{padding:6px 12px}
+.btn{box-shadow:0 0 18px #7c3aed66;font-weight:600}.btn:hover{filter:brightness(1.15)}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center;margin:34px 0;padding:18px;border:1px solid var(--ln);border-radius:18px;background:var(--card);box-shadow:0 0 40px #4c1d9533}
+.hero img{border-radius:12px;width:100%;aspect-ratio:16/9;object-fit:cover}
+h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.2;margin:8px 0;text-shadow:0 0 22px #7c3aed77}
+.tag{display:inline-block;font-size:.72rem;text-transform:uppercase;letter-spacing:.12em;color:#c4b5fd;border:1px solid #7c3aed88;border-radius:20px;padding:1px 10px}
+.sh{margin:38px 0 14px;font-size:1.4rem;border-left:3px solid var(--p);padding-left:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:14px;overflow:hidden;color:var(--t);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 0 24px #7c3aed55}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.cb{padding:12px 14px 16px}.cb h3{font-size:1.08rem;line-height:1.3;margin:6px 0}.cb p{font-size:.9rem;color:var(--m);line-height:1.5}.cb small,.muted{color:var(--m);font-size:.82rem}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.cat{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:18px;color:var(--t);transition:.25s}
+.cat:hover{box-shadow:0 0 24px #3b82f655;transform:translateY(-3px)}.cat b{font-size:2rem}.cat p{font-size:.88rem;color:var(--m);line-height:1.45;margin:4px 0}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}.chip{background:#12153a;border:1px solid var(--ln)}.chip.on{background:linear-gradient(135deg,var(--p),var(--b))}
+.art{max-width:760px;margin:30px auto}.art .hi{border-radius:14px;width:100%;aspect-ratio:16/9;object-fit:cover;margin:16px 0}
+.meta{color:var(--m);font-size:.9rem}
+.art h2{margin:30px 0 8px;font-size:1.4rem;color:#c4b5fd}.art p,.art ul{margin:12px 0}.art ul{padding-left:22px}
+.toc{border:1px solid var(--ln);background:var(--card);border-radius:12px;padding:12px 18px;margin:18px 0}.toc ol{padding-left:20px}
+.src{border-top:1px solid var(--ln);margin-top:30px;padding-top:6px;font-size:.9rem;word-break:break-word}
+.pn{display:flex;justify-content:space-between;gap:12px;margin:30px 0}.pn a{flex:1;border:1px solid var(--ln);border-radius:12px;padding:10px 14px;background:var(--card);font-size:.9rem}.pn a:last-child{text-align:right}
+.txt{max-width:760px;margin:30px auto}.txt h1{margin-bottom:10px}.txt p{margin:12px 0}
+.txt input,.txt textarea{width:100%;background:#0c0e2b;border:1px solid var(--ln);color:#fff;border-radius:10px;padding:10px;margin:6px 0 12px;font:inherit}
+footer{border-top:1px solid var(--ln);background:#05061a;text-align:center;padding:22px 18px;font-size:.9rem;color:var(--m)}footer a{margin:0 10px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}#mb{display:block}nav{display:none;width:100%;flex-direction:column;gap:8px;margin:0}nav.open{display:flex}#sf{width:100%}#sf input{flex:1;width:auto}body{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
